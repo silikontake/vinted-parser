@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinted Parser</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🛍️ Vinted Parser</h1>
+        <div id="status">Готов к настройке</div>
+        
+        <label>Ключевые слова:</label>
+        <input type="text" id="keywords" placeholder="nike, adidas">
+        
+        <label>Исключить:</label>
+        <input type="text" id="exclude" placeholder="replica, fake">
+        
+        <label>Локация (fr, de...):</label>
+        <input type="text" id="location" placeholder="fr">
+        
+        <label>Цена от: <input type="number" id="price_min" value="0"></label>
+        <label>до: <input type="number" id="price_max" value="99999"></label>
+        
+        <button onclick="saveFilters()">Сохранить фильтры</button>
+        <button onclick="buySubscription()">Купить подписку (400 Stars)</button>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
