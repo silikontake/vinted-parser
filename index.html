@@ -10,23 +10,28 @@
 <body>
     <div class="container">
         <h1>🛍️ Vinted Parser</h1>
-        <div id="status">Готов к настройке</div>
+        <div id="status">Готов к настройке фильтров</div>
+        
+        <h2>Фильтры поиска</h2>
         
         <label>Ключевые слова:</label>
-        <input type="text" id="keywords" placeholder="nike, adidas">
+        <input type="text" id="keywords" placeholder="например: nike air force">
         
-        <label>Исключить:</label>
-        <input type="text" id="exclude" placeholder="replica, fake">
+        <label>Исключить слова:</label>
+        <input type="text" id="exclude" placeholder="например: replica, fake">
         
-        <label>Локация (fr, de...):</label>
-        <input type="text" id="location" placeholder="fr">
+        <label>Локация (страна):</label>
+        <input type="text" id="location" placeholder="fr, de, pl и т.д.">
         
         <label>Цена от: <input type="number" id="price_min" value="0"></label>
-        <label>до: <input type="number" id="price_max" value="99999"></label>
+        <label>Цена до: <input type="number" id="price_max" value="99999"></label>
         
-        <button onclick="saveFilters()">Сохранить фильтры</button>
-        <button onclick="buySubscription()">Купить подписку (400 Stars)</button>
+        <button onclick="saveFilters()">💾 Сохранить фильтры</button>
+        <button onclick="buySubscription()">⭐ Купить подписку (400 Stars)</button>
+        
+        <div id="log" style="margin-top: 20px; font-size: 14px;"></div>
     </div>
+
     <script src="app.js"></script>
 </body>
 </html>
